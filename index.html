@@ -1,0 +1,1154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Efficiency Air Inc. — Air Conditioning & Heating | Woodland Hills, CA</title>
+<meta name="description" content="Efficiency Air Inc. provides expert HVAC installation, repair, and service across Los Angeles and Ventura Counties. 25+ years. Top-rated on Google, HomeAdvisor, and Angi.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+:root{
+  --navy:#0D2B4E;
+  --navy-mid:#143660;
+  --navy-light:#1A4A82;
+  --red:#C8281E;
+  --red-dark:#A82018;
+  --sky:#2B88D8;
+  --sky-light:#E8F3FC;
+  --white:#FFFFFF;
+  --off-white:#F5F7FA;
+  --gray:#6B7A8D;
+  --light-gray:#E2E8EF;
+  --dark-text:#0D1B2A;
+  --font-display:'Barlow Condensed',sans-serif;
+  --font-body:'Barlow',sans-serif;
+}
+
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--font-body);
+  font-weight:400;
+  color:var(--dark-text);
+  background:var(--white);
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+
+/* TOP BAR */
+.topbar{
+  background:var(--navy);
+  padding:8px 0;
+}
+.topbar-inner{
+  max-width:1200px;margin:0 auto;padding:0 32px;
+  display:flex;justify-content:space-between;align-items:center;
+}
+.topbar-left{
+  font-family:var(--font-body);
+  font-size:13px;color:rgba(255,255,255,0.75);
+  letter-spacing:0.03em;
+}
+.topbar-right{
+  display:flex;align-items:center;gap:24px;
+}
+.topbar-phone{
+  font-family:var(--font-display);
+  font-size:18px;font-weight:700;
+  color:var(--white);letter-spacing:0.04em;
+}
+.topbar-phone span{color:#7BBFED}
+.topbar-badge{
+  font-size:11px;font-weight:500;
+  color:var(--navy);background:var(--white);
+  padding:3px 10px;border-radius:2px;
+  letter-spacing:0.06em;text-transform:uppercase;
+}
+
+/* NAV */
+.nav{
+  position:sticky;top:0;z-index:100;
+  background:var(--white);
+  border-bottom:3px solid var(--sky);
+  box-shadow:0 2px 16px rgba(0,0,0,0.08);
+}
+.nav-inner{
+  max-width:1200px;margin:0 auto;padding:0 32px;
+  height:72px;display:flex;align-items:center;
+  justify-content:space-between;gap:32px;
+}
+.nav-logo{
+  display:flex;align-items:center;gap:14px;
+  flex-shrink:0;
+}
+.nav-logo-mark{
+  width:52px;height:52px;
+  background:var(--navy);
+  clip-path:polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+  display:flex;align-items:center;justify-content:center;
+  position:relative;
+}
+.nav-logo-mark::after{
+  content:'E';
+  font-family:var(--font-display);
+  font-size:24px;font-weight:800;
+  color:var(--sky);
+}
+.nav-logo-text{}
+.nav-logo-name{
+  font-family:var(--font-display);
+  font-size:22px;font-weight:700;
+  color:var(--navy);letter-spacing:0.04em;
+  line-height:1.1;
+}
+.nav-logo-sub{
+  font-size:11px;color:var(--gray);
+  letter-spacing:0.08em;text-transform:uppercase;
+}
+.nav-links{
+  display:flex;align-items:center;gap:8px;
+  list-style:none;flex:1;justify-content:center;
+}
+.nav-links a{
+  font-family:var(--font-body);
+  font-size:14px;font-weight:500;
+  color:var(--navy);padding:6px 14px;
+  border-radius:4px;
+  transition:background 0.2s,color 0.2s;
+  white-space:nowrap;
+}
+.nav-links a:hover{background:var(--sky-light);color:var(--sky)}
+.nav-cta{
+  font-family:var(--font-display);
+  font-size:15px;font-weight:700;
+  letter-spacing:0.06em;text-transform:uppercase;
+  color:var(--white);
+  background:var(--red);
+  padding:12px 24px;
+  border:none;cursor:pointer;
+  border-radius:4px;
+  transition:background 0.2s,transform 0.15s;
+  white-space:nowrap;
+  flex-shrink:0;
+}
+.nav-cta:hover{background:var(--red-dark);transform:translateY(-1px)}
+
+/* HERO */
+.hero{
+  background:var(--navy);
+  position:relative;overflow:hidden;
+  min-height:580px;
+  display:flex;align-items:center;
+}
+.hero-bg{
+  position:absolute;inset:0;
+  background:
+    linear-gradient(135deg, rgba(13,43,78,0.95) 0%, rgba(20,54,96,0.85) 50%, rgba(26,74,130,0.7) 100%);
+  z-index:1;
+}
+.hero-pattern{
+  position:absolute;inset:0;
+  background-image:
+    repeating-linear-gradient(0deg, transparent, transparent 60px, rgba(43,136,216,0.06) 60px, rgba(43,136,216,0.06) 61px),
+    repeating-linear-gradient(90deg, transparent, transparent 60px, rgba(43,136,216,0.06) 60px, rgba(43,136,216,0.06) 61px);
+  z-index:0;
+}
+.hero-accent{
+  position:absolute;right:-80px;top:-80px;
+  width:500px;height:500px;
+  background:radial-gradient(circle, rgba(43,136,216,0.15) 0%, transparent 70%);
+  z-index:0;
+}
+.hero-inner{
+  max-width:1200px;margin:0 auto;padding:80px 32px;
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1fr 400px;
+  gap:60px;align-items:center;
+  width:100%;
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:10px;
+  font-family:var(--font-body);
+  font-size:12px;font-weight:500;
+  color:#7BBFED;
+  letter-spacing:0.16em;text-transform:uppercase;
+  margin-bottom:20px;
+}
+.hero-tag::before{
+  content:'';display:block;
+  width:28px;height:2px;background:#7BBFED;
+}
+.hero-headline{
+  font-family:var(--font-display);
+  font-size:clamp(48px,6vw,76px);
+  font-weight:800;line-height:0.95;
+  letter-spacing:0.01em;
+  color:var(--white);
+  margin-bottom:20px;
+  text-transform:uppercase;
+}
+.hero-headline span{color:#7BBFED}
+.hero-sub{
+  font-size:16px;font-weight:300;
+  color:rgba(255,255,255,0.75);
+  line-height:1.7;max-width:520px;
+  margin-bottom:36px;
+}
+.hero-actions{
+  display:flex;align-items:center;gap:16px;
+  flex-wrap:wrap;
+}
+.btn-hero-primary{
+  font-family:var(--font-display);
+  font-size:16px;font-weight:700;
+  letter-spacing:0.08em;text-transform:uppercase;
+  color:var(--white);background:var(--red);
+  padding:16px 32px;border-radius:4px;
+  border:none;cursor:pointer;
+  transition:background 0.2s,transform 0.15s;
+  display:inline-block;
+}
+.btn-hero-primary:hover{background:var(--red-dark);transform:translateY(-1px)}
+.btn-hero-secondary{
+  font-family:var(--font-display);
+  font-size:16px;font-weight:600;
+  letter-spacing:0.06em;text-transform:uppercase;
+  color:var(--white);
+  border:2px solid rgba(255,255,255,0.4);
+  padding:14px 28px;border-radius:4px;
+  transition:border-color 0.2s,background 0.2s;
+  display:flex;align-items:center;gap:10px;
+}
+.btn-hero-secondary:hover{border-color:rgba(255,255,255,0.8);background:rgba(255,255,255,0.06)}
+.btn-phone-icon{font-size:18px}
+
+.hero-stats{
+  display:flex;gap:32px;margin-top:40px;
+}
+.hero-stat{}
+.hero-stat-num{
+  font-family:var(--font-display);
+  font-size:40px;font-weight:800;
+  color:var(--white);line-height:1;
+  letter-spacing:0.02em;
+}
+.hero-stat-label{
+  font-size:11px;font-weight:400;
+  color:rgba(255,255,255,0.55);
+  letter-spacing:0.1em;text-transform:uppercase;
+  margin-top:4px;
+}
+
+/* HERO QUOTE CARD */
+.hero-card{
+  background:var(--white);
+  border-radius:8px;
+  overflow:hidden;
+  box-shadow:0 20px 60px rgba(0,0,0,0.3);
+}
+.hero-card-header{
+  background:var(--navy-mid);
+  padding:20px 24px;
+}
+.hero-card-title{
+  font-family:var(--font-display);
+  font-size:20px;font-weight:700;
+  color:var(--white);letter-spacing:0.04em;
+  text-transform:uppercase;
+}
+.hero-card-sub{
+  font-size:12px;color:rgba(255,255,255,0.6);
+  margin-top:4px;
+}
+.hero-card-body{
+  padding:24px;
+  display:flex;flex-direction:column;gap:14px;
+}
+.hero-card-field{
+  display:flex;flex-direction:column;gap:6px;
+}
+.hero-card-label{
+  font-size:11px;font-weight:500;
+  color:var(--gray);letter-spacing:0.1em;
+  text-transform:uppercase;
+}
+.hero-card-input{
+  width:100%;padding:10px 14px;
+  border:1.5px solid var(--light-gray);
+  border-radius:4px;
+  font-family:var(--font-body);
+  font-size:14px;color:var(--dark-text);
+  outline:none;
+  transition:border-color 0.2s;
+  background:var(--off-white);
+}
+.hero-card-input:focus{border-color:var(--sky)}
+.hero-card-select{
+  width:100%;padding:10px 14px;
+  border:1.5px solid var(--light-gray);
+  border-radius:4px;
+  font-family:var(--font-body);
+  font-size:14px;color:var(--dark-text);
+  outline:none;background:var(--off-white);
+  cursor:pointer;
+}
+.hero-card-submit{
+  width:100%;
+  font-family:var(--font-display);
+  font-size:16px;font-weight:700;
+  letter-spacing:0.08em;text-transform:uppercase;
+  color:var(--white);background:var(--red);
+  padding:14px;border:none;
+  border-radius:4px;cursor:pointer;
+  transition:background 0.2s;
+  margin-top:4px;
+}
+.hero-card-submit:hover{background:var(--red-dark)}
+.hero-card-note{
+  font-size:11px;color:var(--gray);
+  text-align:center;
+}
+
+/* TRUST BAR */
+.trust-bar{
+  background:var(--off-white);
+  border-bottom:1px solid var(--light-gray);
+  padding:20px 0;
+}
+.trust-bar-inner{
+  max-width:1200px;margin:0 auto;padding:0 32px;
+  display:flex;align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;gap:16px;
+}
+.trust-item{
+  display:flex;align-items:center;gap:10px;
+}
+.trust-icon{
+  width:36px;height:36px;
+  background:var(--sky);
+  border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:16px;flex-shrink:0;
+}
+.trust-text{}
+.trust-title{
+  font-size:13px;font-weight:600;
+  color:var(--navy);
+}
+.trust-sub{
+  font-size:11px;color:var(--gray);
+}
+.trust-divider{
+  width:1px;height:40px;
+  background:var(--light-gray);
+}
+
+/* RATINGS BAR */
+.ratings-bar{
+  background:var(--navy);
+  padding:16px 0;
+}
+.ratings-bar-inner{
+  max-width:1200px;margin:0 auto;padding:0 32px;
+  display:flex;align-items:center;
+  justify-content:center;gap:40px;
+  flex-wrap:wrap;
+}
+.rating-item{
+  display:flex;align-items:center;gap:12px;
+}
+.rating-platform{
+  font-family:var(--font-display);
+  font-size:15px;font-weight:700;
+  color:rgba(255,255,255,0.6);
+  letter-spacing:0.06em;text-transform:uppercase;
+}
+.rating-stars{
+  color:#FFB800;font-size:16px;letter-spacing:2px;
+}
+.rating-count{
+  font-size:13px;color:rgba(255,255,255,0.55);
+}
+.rating-divider{
+  width:1px;height:28px;
+  background:rgba(255,255,255,0.15);
+}
+
+/* SECTIONS */
+.section{padding:80px 0}
+.section-inner{max-width:1200px;margin:0 auto;padding:0 32px}
+.section--gray{background:var(--off-white)}
+.section--navy{background:var(--navy)}
+
+.section-tag{
+  font-family:var(--font-body);
+  font-size:11px;font-weight:600;
+  color:var(--sky);
+  letter-spacing:0.2em;text-transform:uppercase;
+  margin-bottom:12px;
+  display:flex;align-items:center;gap:10px;
+}
+.section-tag::before{
+  content:'';width:24px;height:2px;background:var(--sky);
+}
+.section-headline{
+  font-family:var(--font-display);
+  font-size:clamp(36px,4vw,56px);
+  font-weight:800;line-height:0.95;
+  color:var(--navy);
+  text-transform:uppercase;
+  letter-spacing:0.02em;
+  margin-bottom:16px;
+}
+.section-headline span{color:var(--sky)}
+.section-headline--white{color:var(--white)}
+.section-body{
+  font-size:16px;font-weight:300;
+  color:var(--gray);line-height:1.7;
+  max-width:600px;margin-bottom:48px;
+}
+
+/* SERVICES GRID */
+.services-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:1px;background:var(--light-gray);
+  border:1px solid var(--light-gray);
+  border-radius:8px;overflow:hidden;
+}
+.service-card{
+  background:var(--white);
+  padding:36px 28px;
+  position:relative;
+  transition:background 0.25s;
+}
+.service-card::after{
+  content:'';
+  position:absolute;top:0;left:0;right:0;
+  height:3px;background:var(--sky);
+  transform:scaleX(0);transform-origin:left;
+  transition:transform 0.3s;
+}
+.service-card:hover{background:var(--sky-light)}
+.service-card:hover::after{transform:scaleX(1)}
+.service-icon{
+  width:44px;height:44px;
+  color:var(--sky);
+  margin-bottom:16px;
+}
+.service-icon svg{width:100%;height:100%;}
+.service-name{
+  font-family:var(--font-display);
+  font-size:22px;font-weight:700;
+  color:var(--navy);letter-spacing:0.03em;
+  text-transform:uppercase;
+  margin-bottom:10px;
+}
+.service-desc{
+  font-size:14px;font-weight:300;
+  color:var(--gray);line-height:1.6;
+  margin-bottom:20px;
+}
+.service-link{
+  font-family:var(--font-display);
+  font-size:13px;font-weight:700;
+  color:var(--sky);
+  letter-spacing:0.1em;text-transform:uppercase;
+  display:flex;align-items:center;gap:6px;
+  transition:gap 0.2s;
+}
+.service-card:hover .service-link{gap:10px}
+
+/* WHY US */
+.why-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:60px;align-items:center;
+}
+.why-list{
+  display:flex;flex-direction:column;gap:24px;
+}
+.why-item{
+  display:flex;gap:20px;align-items:flex-start;
+  padding:20px;
+  border:1px solid var(--light-gray);
+  border-radius:6px;
+  background:var(--white);
+  transition:border-color 0.2s,box-shadow 0.2s;
+}
+.why-item:hover{
+  border-color:var(--sky);
+  box-shadow:0 4px 16px rgba(43,136,216,0.1);
+}
+.why-num{
+  font-family:var(--font-display);
+  font-size:36px;font-weight:800;
+  color:var(--light-gray);
+  line-height:1;flex-shrink:0;
+  width:48px;
+}
+.why-content{}
+.why-title{
+  font-family:var(--font-display);
+  font-size:18px;font-weight:700;
+  color:var(--navy);
+  text-transform:uppercase;letter-spacing:0.04em;
+  margin-bottom:6px;
+}
+.why-desc{
+  font-size:14px;font-weight:300;
+  color:var(--gray);line-height:1.6;
+}
+.why-visual{
+  background:var(--navy);
+  border-radius:8px;
+  padding:48px 40px;
+  display:flex;flex-direction:column;gap:28px;
+}
+.why-stat{}
+.why-stat-num{
+  font-family:var(--font-display);
+  font-size:64px;font-weight:800;
+  color:var(--white);line-height:1;
+  letter-spacing:0.02em;
+}
+.why-stat-num span{color:#7BBFED;font-size:40px}
+.why-stat-label{
+  font-size:14px;color:rgba(255,255,255,0.6);
+  margin-top:4px;
+}
+.why-divider{height:1px;background:rgba(255,255,255,0.1)}
+
+/* REVIEWS */
+.reviews-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:24px;
+}
+.review-card{
+  background:rgba(255,255,255,0.05);
+  border:1px solid rgba(255,255,255,0.1);
+  border-radius:8px;
+  padding:28px;
+}
+.review-stars{color:#FFB800;font-size:14px;letter-spacing:2px;margin-bottom:14px}
+.review-text{
+  font-size:14px;font-weight:300;
+  color:rgba(255,255,255,0.8);
+  line-height:1.7;margin-bottom:16px;
+  font-style:italic;
+}
+.review-author{
+  font-family:var(--font-display);
+  font-size:14px;font-weight:700;
+  color:rgba(255,255,255,0.5);
+  letter-spacing:0.06em;text-transform:uppercase;
+}
+
+/* EMERGENCY CTA */
+.emergency{
+  background:var(--red);
+  padding:48px 0;
+  position:relative;overflow:hidden;
+}
+.emergency::before{
+  content:'CALL NOW';
+  position:absolute;right:-20px;top:50%;
+  transform:translateY(-50%);
+  font-family:var(--font-display);
+  font-size:160px;font-weight:800;
+  color:rgba(255,255,255,0.07);
+  white-space:nowrap;
+  pointer-events:none;
+}
+.emergency-inner{
+  max-width:1200px;margin:0 auto;padding:0 32px;
+  display:flex;align-items:center;
+  justify-content:space-between;gap:32px;
+  position:relative;z-index:1;
+}
+.emergency-text{}
+.emergency-title{
+  font-family:var(--font-display);
+  font-size:clamp(28px,4vw,48px);
+  font-weight:800;color:var(--white);
+  text-transform:uppercase;letter-spacing:0.02em;
+  line-height:1;
+}
+.emergency-sub{
+  font-size:15px;color:rgba(255,255,255,0.8);
+  margin-top:8px;
+}
+.emergency-phone{
+  font-family:var(--font-display);
+  font-size:clamp(32px,5vw,56px);
+  font-weight:800;color:var(--white);
+  letter-spacing:0.04em;
+  white-space:nowrap;
+  border:3px solid rgba(255,255,255,0.4);
+  padding:16px 32px;border-radius:4px;
+  transition:background 0.2s,border-color 0.2s;
+}
+.emergency-phone:hover{background:rgba(255,255,255,0.1);border-color:rgba(255,255,255,0.8)}
+
+/* SERVICE AREA */
+.area-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr 1fr;
+  gap:8px;
+}
+.area-tag{
+  background:var(--sky-light);
+  border:1px solid #C8DEF0;
+  border-radius:4px;
+  padding:8px 14px;
+  font-size:13px;font-weight:400;
+  color:var(--navy);
+  text-align:center;
+}
+
+/* FOOTER */
+.footer{
+  background:var(--dark-text);
+  padding:60px 0 32px;
+}
+.footer-inner{
+  max-width:1200px;margin:0 auto;padding:0 32px;
+}
+.footer-grid{
+  display:grid;
+  grid-template-columns:2fr 1fr 1fr 1fr;
+  gap:48px;
+  padding-bottom:48px;
+  border-bottom:1px solid rgba(255,255,255,0.1);
+}
+.footer-brand{}
+.footer-logo-name{
+  font-family:var(--font-display);
+  font-size:28px;font-weight:800;
+  color:var(--white);letter-spacing:0.04em;
+  margin-bottom:4px;
+}
+.footer-logo-sub{
+  font-size:12px;color:var(--gray);
+  letter-spacing:0.08em;text-transform:uppercase;
+  margin-bottom:16px;
+}
+.footer-desc{
+  font-size:13px;color:rgba(255,255,255,0.45);
+  line-height:1.7;margin-bottom:20px;
+}
+.footer-contact-item{
+  font-size:13px;color:rgba(255,255,255,0.6);
+  margin-bottom:6px;display:flex;gap:8px;
+}
+.footer-col-title{
+  font-family:var(--font-display);
+  font-size:15px;font-weight:700;
+  color:var(--white);letter-spacing:0.08em;
+  text-transform:uppercase;margin-bottom:16px;
+}
+.footer-links{list-style:none;display:flex;flex-direction:column;gap:8px}
+.footer-links a{
+  font-size:13px;color:rgba(255,255,255,0.5);
+  transition:color 0.2s;
+}
+.footer-links a:hover{color:var(--sky)}
+.footer-bottom{
+  padding-top:24px;
+  display:flex;justify-content:space-between;
+  align-items:center;flex-wrap:wrap;gap:12px;
+}
+.footer-copy{
+  font-size:12px;color:rgba(255,255,255,0.3);
+}
+.footer-license{
+  font-size:12px;color:rgba(255,255,255,0.3);
+}
+
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(20px);transition:opacity 0.6s,transform 0.6s}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+/* RESPONSIVE */
+@media(max-width:1024px){
+  .hero-inner{grid-template-columns:1fr}
+  .hero-card{max-width:480px}
+  .why-grid{grid-template-columns:1fr}
+  .why-visual{display:none}
+  .services-grid{grid-template-columns:1fr 1fr}
+  .reviews-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .area-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .topbar-inner{flex-direction:column;gap:6px;text-align:center}
+  .nav-inner{padding:0 16px}
+  .nav-links{display:none}
+  .hero-inner{padding:48px 16px}
+  .section-inner{padding:0 16px}
+  .section{padding:60px 0}
+  .services-grid{grid-template-columns:1fr}
+  .ratings-bar-inner{gap:20px}
+  .emergency-inner{flex-direction:column;text-align:center}
+  .footer-grid{grid-template-columns:1fr}
+  .area-grid{grid-template-columns:1fr 1fr}
+  .hero-stats{gap:20px}
+}
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="topbar-left">Serving Los Angeles &amp; Ventura Counties — San Fernando Valley · Santa Clarita · Simi Valley</div>
+    <div class="topbar-right">
+      <div class="topbar-phone"><span>📞</span> (888) 651-0911</div>
+      <div class="topbar-badge">Available Now</div>
+    </div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">
+      <div class="nav-logo-mark"></div>
+      <div class="nav-logo-text">
+        <div class="nav-logo-name">Efficiency Air Inc.</div>
+        <div class="nav-logo-sub">Air Conditioning &amp; Heating</div>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#locations">Service Areas</a></li>
+    </ul>
+    <a href="#quote" class="nav-cta">Request a Quote</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-pattern"></div>
+  <div class="hero-accent"></div>
+  <div class="hero-bg"></div>
+
+  <div class="hero-inner">
+    <div>
+      <div class="hero-tag">Woodland Hills, CA — Est. 1999</div>
+      <h1 class="hero-headline">
+        LA's Trusted<br>
+        HVAC <span>Experts</span>
+      </h1>
+      <p class="hero-sub">
+        Installation, repair, and service for air conditioning and heating systems across Los Angeles and Ventura Counties. Licensed, bonded, and backed by 25+ years of five-star service.
+      </p>
+      <div class="hero-actions">
+        <a href="tel:8886510911" class="btn-hero-primary">Call (888) 651-0911</a>
+        <a href="#quote" class="btn-hero-secondary">
+          <span class="btn-phone-icon">📋</span>
+          Get a Free Quote
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-num">25+</div>
+          <div class="hero-stat-label">Years in business</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">292</div>
+          <div class="hero-stat-label">Five-star reviews</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">185+</div>
+          <div class="hero-stat-label">Permitted projects</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- QUOTE CARD -->
+    <div class="hero-card" id="quote">
+      <div class="hero-card-header">
+        <div class="hero-card-title">Request a Free Quote</div>
+        <div class="hero-card-sub">We respond within one business day — usually same day.</div>
+      </div>
+      <div class="hero-card-body">
+        <div class="hero-card-field">
+          <label class="hero-card-label">Your name</label>
+          <input type="text" class="hero-card-input" placeholder="Jane Smith">
+        </div>
+        <div class="hero-card-field">
+          <label class="hero-card-label">Phone number</label>
+          <input type="tel" class="hero-card-input" placeholder="(818) 555-0000">
+        </div>
+        <div class="hero-card-field">
+          <label class="hero-card-label">Service needed</label>
+          <select class="hero-card-select">
+            <option value="">Select a service...</option>
+            <option>Air Conditioning — Installation</option>
+            <option>Air Conditioning — Repair</option>
+            <option>Heating / Furnace — Installation</option>
+            <option>Heating / Furnace — Repair</option>
+            <option>Ductless Mini-Split</option>
+            <option>Indoor Air Quality</option>
+            <option>Thermostat / Zone Systems</option>
+            <option>Emergency Service</option>
+            <option>Other / Not Sure</option>
+          </select>
+        </div>
+        <div class="hero-card-field">
+          <label class="hero-card-label">ZIP code</label>
+          <input type="text" class="hero-card-input" placeholder="91364">
+        </div>
+        <button class="hero-card-submit">Submit Request →</button>
+        <div class="hero-card-note">No obligation. Free estimates on all installations.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RATINGS BAR -->
+<div class="ratings-bar">
+  <div class="ratings-bar-inner">
+    <div class="rating-item">
+      <div class="rating-platform">Google</div>
+      <div class="rating-stars">★★★★★</div>
+      <div class="rating-count">5.0 · 38 reviews</div>
+    </div>
+    <div class="rating-divider"></div>
+    <div class="rating-item">
+      <div class="rating-platform">Angi</div>
+      <div class="rating-stars">★★★★★</div>
+      <div class="rating-count">4.9 · 292 reviews</div>
+    </div>
+    <div class="rating-divider"></div>
+    <div class="rating-item">
+      <div class="rating-platform">HomeAdvisor</div>
+      <div class="rating-stars">★★★★★</div>
+      <div class="rating-count">Five Star Award — 6 Years</div>
+    </div>
+    <div class="rating-divider"></div>
+    <div class="rating-item">
+      <div class="rating-platform">Yelp</div>
+      <div class="rating-stars">★★★★★</div>
+      <div class="rating-count">4.4 · 54 reviews</div>
+    </div>
+  </div>
+</div>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-bar-inner">
+    <div class="trust-item">
+      <div class="trust-icon">🏆</div>
+      <div class="trust-text">
+        <div class="trust-title">Top 1% Contractor</div>
+        <div class="trust-sub">BuildZoom Score: 122</div>
+      </div>
+    </div>
+    <div class="trust-divider"></div>
+    <div class="trust-item">
+      <div class="trust-icon">🛡️</div>
+      <div class="trust-text">
+        <div class="trust-title">Licensed &amp; Insured</div>
+        <div class="trust-sub">CA License #883820</div>
+      </div>
+    </div>
+    <div class="trust-divider"></div>
+    <div class="trust-item">
+      <div class="trust-icon">⚡</div>
+      <div class="trust-text">
+        <div class="trust-title">Same-Day Service</div>
+        <div class="trust-sub">Emergency calls available</div>
+      </div>
+    </div>
+    <div class="trust-divider"></div>
+    <div class="trust-item">
+      <div class="trust-icon">✅</div>
+      <div class="trust-text">
+        <div class="trust-title">Satisfaction Guaranteed</div>
+        <div class="trust-sub">On every job, every time</div>
+      </div>
+    </div>
+    <div class="trust-divider"></div>
+    <div class="trust-item">
+      <div class="trust-icon">💰</div>
+      <div class="trust-text">
+        <div class="trust-title">Free Estimates</div>
+        <div class="trust-sub">All installation projects</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="section" id="services">
+  <div class="section-inner">
+    <div class="reveal">
+      <div class="section-tag">What we do</div>
+      <h2 class="section-headline">HVAC Services We <span>Offer</span></h2>
+      <p class="section-body">From emergency AC repair to full system installations, Efficiency Air handles it all. Serving homeowners and businesses across LA and Ventura Counties for over 25 years.</p>
+    </div>
+    <div class="services-grid reveal">
+      <div class="service-card">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="2" x2="12" y2="22"/><path d="M17 7l-5 5-5-5"/><path d="M17 17l-5-5-5 5"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M7 7l5 5 5-5"/><path d="M7 17l5-5 5 5"/></svg></div>
+        <div class="service-name">Air Conditioning</div>
+        <p class="service-desc">Installation, repair, and maintenance for all AC systems. We'll have your home cool and comfortable — fast.</p>
+        <div class="service-link">Learn more →</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C8 6 6 10 8 14c-2-1-3-3-3-5C3 14 5 20 12 22c7-2 9-8 7-13-1 2-3 3-4 3 2-3 1-7-3-10z"/></svg></div>
+        <div class="service-name">Heating &amp; Furnace</div>
+        <p class="service-desc">Full-service heating and furnace installation and repair. Keep your home warm all winter long.</p>
+        <div class="service-link">Learn more →</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"/></svg></div>
+        <div class="service-name">Indoor Air Quality</div>
+        <p class="service-desc">Regular maintenance and air quality services to keep your HVAC running efficiently and your air clean.</p>
+        <div class="service-link">Learn more →</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg></div>
+        <div class="service-name">Thermostats</div>
+        <p class="service-desc">Smart thermostat installation and repair — including Nest and Ecobee — for maximum comfort and efficiency.</p>
+        <div class="service-link">Learn more →</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/><circle cx="15" cy="15" r="2"/><path d="M15 13v-2M15 19v-2M13 15h-2M19 15h-2"/></svg></div>
+        <div class="service-name">Zone Systems</div>
+        <p class="service-desc">Custom zone control systems so every room in your home is exactly the temperature you want.</p>
+        <div class="service-link">Learn more →</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg></div>
+        <div class="service-name">Ductless Mini-Split</div>
+        <p class="service-desc">Ductless systems for offices, additions, and spaces where traditional HVAC isn't practical.</p>
+        <div class="service-link">Learn more →</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EMERGENCY CTA -->
+<div class="emergency">
+  <div class="emergency-inner">
+    <div class="emergency-text">
+      <div class="emergency-title">AC Down? Don't Wait.</div>
+      <div class="emergency-sub">We offer same-day emergency service across the San Fernando Valley and Greater LA.</div>
+    </div>
+    <a href="tel:8886510911" class="emergency-phone">(888) 651-0911</a>
+  </div>
+</div>
+
+<!-- WHY US -->
+<section class="section section--gray" id="why">
+  <div class="section-inner">
+    <div class="reveal">
+      <div class="section-tag">Why Efficiency Air</div>
+      <h2 class="section-headline">25 Years of <span>Five-Star</span> Service</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-list reveal">
+        <div class="why-item">
+          <div class="why-num">01</div>
+          <div class="why-content">
+            <div class="why-title">Top-Rated Across Every Platform</div>
+            <p class="why-desc">4.9 stars on Angi with 292 reviews. Five-star HomeAdvisor award six years running. Top 1% of all California licensed contractors on BuildZoom.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-num">02</div>
+          <div class="why-content">
+            <div class="why-title">Licensed, Bonded &amp; Insured</div>
+            <p class="why-desc">California Contractor License #883820. Every job is fully permitted and meets California energy requirements. No shortcuts, no surprises.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-num">03</div>
+          <div class="why-content">
+            <div class="why-title">Competitive Pricing, No Hidden Fees</div>
+            <p class="why-desc">Free estimates on all installations. Transparent pricing before any work begins. No price changes from quote to completion — ever.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-num">04</div>
+          <div class="why-content">
+            <div class="why-title">Fast, Clean, Professional</div>
+            <p class="why-desc">Our crews show up on time, complete the job efficiently, and leave your home cleaner than they found it. That's a promise, not a tagline.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="why-visual reveal">
+        <div class="why-stat">
+          <div class="why-stat-num">292<span>+</span></div>
+          <div class="why-stat-label">Five-star reviews on Angi</div>
+        </div>
+        <div class="why-divider"></div>
+        <div class="why-stat">
+          <div class="why-stat-num">25<span>yrs</span></div>
+          <div class="why-stat-label">Serving LA &amp; Ventura Counties</div>
+        </div>
+        <div class="why-divider"></div>
+        <div class="why-stat">
+          <div class="why-stat-num">185<span>+</span></div>
+          <div class="why-stat-label">Permitted projects completed</div>
+        </div>
+        <div class="why-divider"></div>
+        <div class="why-stat">
+          <div class="why-stat-num">Top<span> 1%</span></div>
+          <div class="why-stat-label">BuildZoom score: 122 of 336,931 CA contractors</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section section--navy" id="reviews">
+  <div class="section-inner">
+    <div class="reveal">
+      <div class="section-tag" style="color:#7BBFED">What customers say</div>
+      <h2 class="section-headline section-headline--white">Real Reviews from <span style="color:#7BBFED">Real Customers</span></h2>
+    </div>
+    <div class="reviews-grid reveal">
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Very professional, stayed on as promised, no price changes, came on time, and cleaned up completely. Tim took the time to show me how to use the new unit. In three words — THEY WERE GREAT!"</p>
+        <div class="review-author">— Verified Angi Customer</div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Efficiency Air Inc is a fabulous company. I received a quote to install a mini split and we were overjoyed with the quality. They showed up on time and installed with ease. Your lifetime customer!"</p>
+        <div class="review-author">— Nathaniel G., Santa Clarita</div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"I had gotten four other estimates. Efficiency Air gave us the best quote and the best warranties. Tim and his team delivered everything they said they would. Everything went very smoothly."</p>
+        <div class="review-author">— Verified Angi Customer</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE AREAS -->
+<section class="section" id="locations">
+  <div class="section-inner">
+    <div class="reveal">
+      <div class="section-tag">Where we work</div>
+      <h2 class="section-headline">Service <span>Locations</span></h2>
+      <p class="section-body">Efficiency Air serves homeowners and businesses across the San Fernando Valley, Santa Clarita Valley, Greater LA, and Ventura County. Don't see your city? Give us a call.</p>
+    </div>
+    <div class="area-grid reveal">
+      <div class="area-tag">Woodland Hills</div>
+      <div class="area-tag">Calabasas</div>
+      <div class="area-tag">West Hills</div>
+      <div class="area-tag">Canoga Park</div>
+      <div class="area-tag">Chatsworth</div>
+      <div class="area-tag">Northridge</div>
+      <div class="area-tag">Sherman Oaks</div>
+      <div class="area-tag">Encino</div>
+      <div class="area-tag">Tarzana</div>
+      <div class="area-tag">Van Nuys</div>
+      <div class="area-tag">Studio City</div>
+      <div class="area-tag">North Hollywood</div>
+      <div class="area-tag">Burbank</div>
+      <div class="area-tag">San Fernando</div>
+      <div class="area-tag">Sylmar</div>
+      <div class="area-tag">Valencia</div>
+      <div class="area-tag">Canyon Country</div>
+      <div class="area-tag">Simi Valley</div>
+      <div class="area-tag">Westlake Village</div>
+      <div class="area-tag">Moorpark</div>
+      <div class="area-tag">Oxnard</div>
+      <div class="area-tag">Santa Barbara</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo-name">Efficiency Air Inc.</div>
+        <div class="footer-logo-sub">Air Conditioning &amp; Heating</div>
+        <p class="footer-desc">Providing expert HVAC services to Los Angeles and Ventura Counties since 1999. Licensed, bonded, and insured. Satisfaction guaranteed on every job.</p>
+        <div class="footer-contact-item"><svg style="width:14px;height:14px;color:var(--sky);flex-shrink:0;margin-top:2px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> (888) 651-0911</div>
+        <div class="footer-contact-item"><svg style="width:14px;height:14px;color:var(--sky);flex-shrink:0;margin-top:2px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> 23371 Mulholland Dr, Ste 215, Woodland Hills, CA 91364</div>
+        <div class="footer-contact-item"><svg style="width:14px;height:14px;color:var(--sky);flex-shrink:0;margin-top:2px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> info@efficiencyairconditioning.com</div>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <ul class="footer-links">
+          <li><a href="#">Air Conditioning</a></li>
+          <li><a href="#">Heating &amp; Furnace</a></li>
+          <li><a href="#">Indoor Air Quality</a></li>
+          <li><a href="#">Thermostats</a></li>
+          <li><a href="#">Zone Systems</a></li>
+          <li><a href="#">Ductless / Mini-Split</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Service Areas</div>
+        <ul class="footer-links">
+          <li><a href="#">San Fernando Valley</a></li>
+          <li><a href="#">Santa Clarita Valley</a></li>
+          <li><a href="#">Greater Los Angeles</a></li>
+          <li><a href="#">Ventura County</a></li>
+          <li><a href="#">Simi Valley</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Company</div>
+        <ul class="footer-links">
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Reviews</a></li>
+          <li><a href="#">Request a Quote</a></li>
+          <li><a href="#">Emergency Service</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2026 Efficiency Air Inc. All rights reserved.</div>
+      <div class="footer-license">CA Contractor License #883820 · Licensed · Bonded · Insured</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+const obs = new IntersectionObserver((entries) => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) {
+      setTimeout(() => e.target.classList.add('visible'), i * 100);
+      obs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.1 });
+document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const target = document.querySelector(a.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+
+</body>
+</html>
